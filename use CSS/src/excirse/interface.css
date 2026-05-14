@@ -1,0 +1,47 @@
+body {
+    scroll-behavior: smooth
+}
+
+#list {
+    /*background-color: aqua;*/
+    font-family: sans-serif;
+    line-height: 1.6;
+    color: #202122;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+#img {
+    max-width: 100%;
+
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+
+}
+
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+ul {
+    font-family: Arial;
+    font-size: 25px;
+}
+
+.chuong {
+    font-family: Arial;
+    font-size: 30px;
+}
+
+p {
+    text-indent: 22px;
+    text-align: justify;
+    font-size: 20px;
+    margin-bottom : 18px;
+    line-height: 1.6;
+}
